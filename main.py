@@ -1,4 +1,4 @@
-from PyQt6.QtWidgets import QApplication, QWidget
+from PyQt6.QtWidgets import QApplication, QWidget, QPushButton
 
 import sys  # to access command line args
 
@@ -7,7 +7,7 @@ import sys  # to access command line args
 # can pass `[]` instead of `sys.argv` if none args ever
 app = QApplication(sys.argv)
 
-window = QWidget()  # create a Qt widget which will be our window
+window = QPushButton()  # create a Qt widget which will be our window
 window.show()  # windows are hidden by default
 
 app.exec()  # start event loop
