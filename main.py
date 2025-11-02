@@ -1,13 +1,12 @@
-from PyQt6.QtWidgets import QApplication, QWidget
-
 import sys  # to access command line args
+from PyQt6.QtWidgets import QApplication, QWidget, QMainWindow
 
 # one QA instance per app
 # grabs command line args via sys.argv
 # can pass `[]` instead of `sys.argv` if none args ever
 app = QApplication(sys.argv)
 
-window = QWidget()  # create a Qt widget which will be our window
+window = QMainWindow()  # create a Qt widget which will be our window
 window.show()  # windows are hidden by default
 
 app.exec()  # start event loop
