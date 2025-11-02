@@ -10,6 +10,9 @@ class MainWindow(QMainWindow):
         self.setWindowTitle("My App")
         button = QPushButton("Press Me!")
 
+        self.setFixedSize(QSize(400, 300))  # fixed size, 400x300px
+            # also .setMaximumSize() and .setMinimumSize()
+
         self.setCentralWidget(button)  # set the central widget of the Window
 
 # one QA instance per app
